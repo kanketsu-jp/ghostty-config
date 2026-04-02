@@ -1,0 +1,86 @@
+# =========================
+# Appearance 
+# =========================
+font-size = 15
+font-family = Source Han Code JP
+theme = Vercel
+palette = 8=#626880
+cursor-style = block
+mouse-hide-while-typing = true
+window-padding-balance = true
+window-save-state = always
+window-colorspace = "display-p3"
+
+# =========================
+# Breakline 
+# =========================
+keybind = shift+enter=text:\x1b\r
+
+# =========================
+# Word by word deletion
+# =========================
+keybind = alt+backspace=text:\x1b\x7f
+# shift+backspace は Quick Terminal トグルに使用するため無効化
+# keybind = shift+backspace=text:\x1b\x7f
+
+# =========================
+# Pane navigation
+# =========================
+keybind = ctrl+h=goto_split:left
+keybind = ctrl+j=goto_split:down
+keybind = ctrl+k=goto_split:up
+keybind = ctrl+l=goto_split:right
+
+# =========================
+# Pane splitting
+# =========================
+keybind = ctrl+shift+v=new_split:right
+keybind = ctrl+shift+h=new_split:down
+
+# =========================
+# Close pane
+# =========================
+keybind = ctrl+x=close_surface
+
+# =========================
+# Resize panes
+# =========================
+keybind = ctrl+comma=resize_split:left,10
+keybind = ctrl+period=resize_split:right,10
+keybind = ctrl+semicolon=resize_split:down,10
+keybind = ctrl+apostrophe=resize_split:up,10
+
+# =========================
+# scroll up/down 
+# =========================
+keybind = ctrl+shift+k=scroll_page_lines:-3
+keybind = ctrl+shift+j=scroll_page_lines:3
+
+# =========================
+# Quick Terminal (iTerm2-like dropdown)
+# =========================
+# Shift+Backspace でグローバルにトグル
+keybind = global:shift+backspace=toggle_quick_terminal
+# 画面上部からドロップダウン表示
+quick-terminal-position = top
+# 画面全体のサイズで表示
+quick-terminal-size = 100%
+# マウスがあるアクティブな画面に表示
+quick-terminal-screen = mouse
+# アニメーション速度
+quick-terminal-animation-duration = 0.15
+# 別の場所をクリックしても閉じない
+quick-terminal-autohide = false
+# フルスクリーンアプリのSpaceに追従して表示
+quick-terminal-space-behavior = move
+# 背景透過 (90%)
+background-opacity = 0.9
+# 軽めの背景ブラー (パフォーマンス考慮)
+background-blur = 10
+
+# =========================
+# Custom Keybindings
+# =========================
+# Unbind default fullscreen toggle to allow Claude Code to use Command+Enter
+keybind = super+enter=unbind
+
